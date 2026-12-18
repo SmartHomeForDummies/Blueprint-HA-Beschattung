@@ -11,7 +11,7 @@ blueprint:
     - Cover: Eine Cover Entität (Rollladen)\n
     - Fenster Sensor: Fenster-Kontakt (binary_sensor) - Optional\n
 
-    ℹ️ Version: v.1.3.1"
+    ℹ️ Version: v.1.3.2"
 
   source_url: https://github.com/SmartHomeForDummies/Blueprint-HA-Beschattung/blob/main/Rollladen_Steuerung.yaml
   domain: automation
