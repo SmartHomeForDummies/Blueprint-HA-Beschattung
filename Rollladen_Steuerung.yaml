@@ -50,17 +50,22 @@ blueprint:
           unit_of_measurement: "%"
           mode: slider
     sunrise_time:
-      name: Sonnenaufgang - Versatz - Zeit
-      description: Versatz Sonnenaufgang.
+      name: Sonnenaufgang - Versatz
+      description: >-
+        Versatz zum Sonnenaufgang im Format HH:MM:SS.
+        Negativ = vor Sonnenaufgang, z. B. -00:30:00.
       default: "00:00:00"
       selector:
-        time:
+        text:
+
     sunset_time:
-      name: Sonnenuntergang - Versatz - Zeit
-      description: Versatz Sonnenuntegang.
+      name: Sonnenuntergang - Versatz
+      description: >-
+        Versatz zum Sonnenuntergang im Format HH:MM:SS.
+        Negativ = vor Sonnenuntergang, z. B. -00:30:00.
       default: "00:00:00"
       selector:
-        time:
+        text:
     time:
       name: Uhrzeit
       description: Frühste Uhrzeit,wann der Rollladen geöffnet werden darf
